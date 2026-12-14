@@ -91,3 +91,7 @@ A normal website cannot read browser history, saved passwords, bookmarks, arbitr
 ## Favicon
 
 The web UI uses `favicon.svg`, a self-contained shield/circuit mark with no external assets.
+
+## More tools at SimiForge
+
+This scanner is one of the free, open-source tools from [SimiForge](https://simiforge.whop.site), Samuel Simiyu's studio for developer tools, UI kits and themes. If you run a website, Consent Kit there adds a cookie consent banner with Google Consent Mode v2 and no third-party scripts.
